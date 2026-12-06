@@ -1,9 +1,9 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy · Hisaab Sheets</title>
+<title>Privacy Policy Â· Hisaab Sheets</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
   <nav><a href="support.html">Support</a></nav></div></header>
 <main class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 28 November 2026</p>
+  <p class="updated">Last updated: 6 December 2026</p>
 
   <p>Hisaab Sheets ("we", "the add-on") is a Google Sheets add-on that creates GST invoices. This policy explains
     what data the add-on accesses, why, and what happens to it.</p>
@@ -29,11 +29,12 @@
       (<code>drive.file</code>): to save invoice PDFs into a folder in your Drive. The add-on cannot see or open any
       other file in your Drive.</li>
     <li><b>Display content in Google Sheets</b> (<code>script.container.ui</code>): to show the sidebar and menus.</li>
-    <li><b>See your primary Google Account email address</b> (<code>userinfo.email</code>): to check whether your
-      account has a Pro plan.</li>
-    <li><b>Connect to an external service</b> (<code>script.external_request</code>): only to ask our licence server
-      whether your email has Pro. Only your email address is sent.</li>
+    <li><b>See your primary Google Account email address</b> (<code>userinfo.email</code>): included by Google with
+      every add-on. The current version does not read or store it.</li>
   </ul>
+  <p>The current version makes <b>no network requests</b> outside Google. When the paid Pro plan launches, a future
+    version will also ask to <b>connect to an external service</b> (<code>script.external_request</code>), only to ask
+    our licence server whether your email address has Pro, and this policy will be updated first.</p>
 
   <h2>Data stored by the add-on</h2>
   <ul>
@@ -44,8 +45,8 @@
       apply the free plan limit.</li>
   </ul>
 
-  <h2>Paid plan (Pro)</h2>
-  <p>If you buy Pro, our payment provider (Razorpay) processes your payment. We receive your email address,
+  <h2>Paid plan (Pro, coming soon)</h2>
+  <p>Once Pro launches: if you buy Pro, our payment provider (Razorpay) processes your payment. We receive your email address,
     the plan and the payment status so we can unlock Pro for that email. We never receive or store your card,
     UPI or bank details. To check whether your account has Pro, the add-on sends your Google account email address
     to our licence server. Nothing else is sent.</p>
@@ -62,7 +63,7 @@
     required by law.</p>
 
   <h2>Deleting your data</h2>
-  <p>Uninstall the add-on from Google Sheets (Extensions → Add-ons → Manage add-ons). Your spreadsheet and PDFs remain yours
+  <p>Uninstall the add-on from Google Sheets (Extensions â†’ Add-ons â†’ Manage add-ons). Your spreadsheet and PDFs remain yours
     to keep or delete in Google Drive. To remove your Pro purchase record, email us and we will delete it within 30 days,
     except where the law requires us to keep payment records.</p>
 
